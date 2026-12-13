@@ -9,7 +9,7 @@ import os
 TEXT = (
     "$46,850 next Friday: the bounce off $46,700 is stalling under "
     "$48,300 resistance after Dec 10's flush, and thin December "
-    "liquidity lets one more liquidation leg run before real bids return."
+    "liquidity lets one more liquidation leg run before real bids step back in."
 )
 
 
